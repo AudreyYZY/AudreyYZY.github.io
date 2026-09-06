@@ -37,8 +37,10 @@ a {
 .site-header {
   min-height: 92vh;
   color: #fff;
+  /* Banner photo: NIR HIMI on Unsplash, Milford Sound, New Zealand. */
   background:
-    linear-gradient(90deg, rgba(12, 21, 20, 0.92) 0%, rgba(12, 21, 20, 0.78) 43%, rgba(12, 21, 20, 0.38) 100%),
+    linear-gradient(90deg, rgba(10, 20, 18, 0.9) 0%, rgba(10, 20, 18, 0.66) 45%, rgba(10, 20, 18, 0.14) 100%),
+    linear-gradient(180deg, rgba(10, 20, 18, 0.22) 0%, rgba(10, 20, 18, 0.42) 100%),
     url("/css/images/banner.jpg") center / cover no-repeat;
 }
 
